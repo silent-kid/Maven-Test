@@ -1,0 +1,10 @@
+package sample_testing;
+
+public class Sampletest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
